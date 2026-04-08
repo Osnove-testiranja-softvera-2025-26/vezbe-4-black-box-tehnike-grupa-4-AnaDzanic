@@ -1,0 +1,9 @@
+Prva validna klasa
+opseg [0,1500] -> unosimo 750 (polovinu) i ocekujemo da placamo 195 za postarinu
+Druga validna klasa
+opseg [1500, 5000] -> unosimo 3250 (polovinu) i ocekujemo da placamo 295 za postarinu
+Treca validna klasa
+opseg [5000+ ] -> unosimo 5000+ (na primer 5500) i ocekujemo da ne placamo postarinu
+
+Prva nevalidna klasa
+sve vrednosti manje od 1
